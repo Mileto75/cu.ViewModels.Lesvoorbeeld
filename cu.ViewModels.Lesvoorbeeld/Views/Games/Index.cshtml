@@ -1,0 +1,26 @@
+﻿@model GamesIndexViewModel
+
+<div class="row">
+    <h2>Our games</h2>
+</div>
+<div class="row">
+    <div class="col col-lg-5 ">
+        <table class="table table-hover table-responsive-lg">
+            <thead>
+                <tr>
+                    <th>Title</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var game in Model.Games)
+                {
+                    <tr>
+                        <td>@game.Value</td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+
+    </div>
+</div>
+
